@@ -27,3 +27,7 @@ npm run dev
 - TypeScript
 - React
 - Tailwind CSS
+
+## GitHub Pages
+
+GitHub Actions builds and deploys the site to GitHub Pages on every push to `main`. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**. The production build prerenders the home page to `.output/public/index.html` and uses the `/smile-pro/` base path for the project site.
